@@ -1,0 +1,32 @@
+# Private configuration files
+pool.conf
+rebelcoin.conf
+.env
+
+# Mining logs
+logs/
+*.log
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Wallet and blockchain data
+wallet.dat
+wallets/
+Data/
+blocks/
+chainstate/
+
+# Backup files
+*.bak
+*.backup
+*.old
+backups/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
